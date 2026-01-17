@@ -1,0 +1,7 @@
+file_handling=open("practice.txt","wt")
+file_handling.write("hello! I am Kartikey Gupta\n")
+file_handling.write("i am learning python")
+file_handling.close()
+file=open("practice.txt","rt")
+content=file.read(50)
+print(content)
